@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Marbo | One light. Every project.</title>
+<meta name="description" content="Marbo is where Marwan Barbood’s apps, tools and games live together: AORM, PROCRET and Bulbul."><link rel="canonical" href="https://marbo.marwanbarbood.com/"><meta name="theme-color" content="#faf9f5" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#141413" media="(prefers-color-scheme:dark)"><meta property="og:type" content="website"><meta property="og:site_name" content="Marbo"><meta property="og:title" content="Marbo | One light. Every project."><meta property="og:description" content="Marbo is where Marwan Barbood’s apps, tools and games live together: AORM, PROCRET and Bulbul."><meta property="og:url" content="https://marbo.marwanbarbood.com/"><meta property="og:image" content="https://marbo.marwanbarbood.com/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -65 100 100'%3E%3Crect x='-50' y='-65' width='100' height='100' rx='22' fill='%23141413'/%3E%3CclipPath id='a'%3E%3Cpath d='M-50-65H50V0H-50z'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23a)' fill='%23fff' stroke='%23fff' stroke-width='5' stroke-linecap='round'%3E%3Ccircle r='14.5'/%3E%3Cpath d='M0.0 -24.5L0.0 -37.0M-10.6 -22.1L-16.1 -33.3M-19.2 -15.3L-28.9 -23.1M-23.9 -5.5L-36.1 -8.2M-23.9 5.5L-36.1 8.2M-19.2 15.3L-28.9 23.1M-10.6 22.1L-16.1 33.3M-0.0 24.5L-0.0 37.0M10.6 22.1L16.1 33.3M19.2 15.3L28.9 23.1M23.9 5.5L36.1 8.2M23.9 -5.5L36.1 -8.2M19.2 -15.3L28.9 -23.1M10.6 -22.1L16.1 -33.3'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Hanken Grotesk, Source Serif 4, IBM Plex Sans Arabic and Noto Naskh Arabic: SIL Open Font License 1.1, served from this site */
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk.woff2) format("woff2");font-weight:100 900;font-display:swap}@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}@font-face{font-family:"Plex Arabic";src:url(fonts/plex-arabic-400.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:"Plex Arabic";src:url(fonts/plex-arabic-500.woff2) format("woff2");font-weight:500;font-display:swap}@font-face{font-family:"Plex Arabic";src:url(fonts/plex-arabic-600.woff2) format("woff2");font-weight:600;font-display:swap}@font-face{font-family:"Plex Arabic";src:url(fonts/plex-arabic-700.woff2) format("woff2");font-weight:700;font-display:swap}@font-face{font-family:"Naskh Arabic";src:url(fonts/naskh-arabic.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#faf9f5,#141413);--card:light-dark(#f5f4ed,#1f1e1c);--btn:light-dark(#e8e6dc,#30302e);--ink:light-dark(#141413,#faf9f5);--dim:light-dark(#5e5d59,#b0aea5);--line:light-dark(#dcd9cd,#3d3d3a);--tile:#e8e6dc;--clay:#d97757;--sans:"Hanken Grotesk","Plex Arabic",sans-serif;--serif:"Source Serif 4","Naskh Arabic",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans);overflow-x:clip}
+a{color:inherit;text-underline-offset:4px}h1,h2,h3,p{margin:0}h2{font:500 clamp(30px,4.4vw,54px)/1.2 var(--serif);text-wrap:balance}h3{font-weight:700;font-size:22px;line-height:1.35}
+.w{max-width:1440px;margin:auto;padding-inline:clamp(16px,4vw,60px)}
+button,.pill,.btn{font:500 14px/1 var(--sans);color:inherit;background:var(--card);border:1px solid var(--line);border-radius:99px;min-height:40px;padding:0 16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+button:hover,.pill:hover{background:var(--btn)}.btn{border-radius:10px;font-size:16px;min-height:46px;background:var(--btn)}.sq{width:40px;flex:none;padding:0;border-radius:10px}:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+.i{width:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tile{background:var(--tile);border-radius:14px;display:grid;place-items:center;flex:none;overflow:hidden}.tile img{width:76%;height:76%;object-fit:contain}
+section{margin-top:clamp(72px,9vw,136px)}@media(pointer:coarse){button,.pill{min-height:44px}.sq{width:44px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+.bar{position:sticky;top:0;z-index:20;background:var(--bg)}.bar>.w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:72px;gap:12px}.bar nav,.bar .r{display:flex;gap:8px}.bar .r{justify-content:flex-end}
+.dd{position:relative}.dd>button[aria-expanded=true]{background:var(--ink);color:var(--bg)}.dd>button .i{width:13px;transition:transform .2s}.dd>button[aria-expanded=true] .i{transform:rotate(180deg)}
+.pop{position:absolute;top:calc(100% + 8px);inset-inline-start:0;background:var(--bg);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px #00000024;padding:10px;display:grid;width:max-content;max-width:min(560px,90vw);visibility:hidden;clip-path:inset(0 0 100% 0 round 16px);transform:translateY(-10px);transition:clip-path .5s cubic-bezier(.2,.85,.2,1),transform .5s cubic-bezier(.2,.85,.2,1),visibility 0s .4s}.r .pop{inset-inline:auto 0}.pop.on{visibility:visible;clip-path:inset(-10px -60px -70px -60px round 16px);transform:none;transition-delay:0s}.pop>*{opacity:0;transform:translateY(-14px);transition:opacity .25s,transform .4s cubic-bezier(.2,.85,.2,1)}.pop.on>*{opacity:1;transform:none;transition-delay:calc(60ms + var(--n,0)*50ms)}.pop>:nth-child(2){--n:1}.pop>:nth-child(3){--n:2}.pop>:nth-child(4){--n:3}.pop>:nth-child(5){--n:4}.pop>:nth-child(6){--n:5}.pop img.th{width:74px;height:46px;object-fit:cover;border-radius:7px}.pop.two{grid-template-columns:1fr 1fr;gap:2px 12px}.pop a{display:flex;align-items:center;gap:11px;padding:8px 10px;border-radius:10px;text-decoration:none;min-height:44px}.pop a:hover{background:var(--card)}.pop .tile{width:36px;height:36px;border-radius:9px}
+.logo{--e:.85s cubic-bezier(.6,0,.2,1);display:flex;align-items:baseline;font:700 24px/1 var(--sans);text-decoration:none}.logo svg{width:42px;height:21px;fill:currentColor;flex:none}.logo g{transition:transform var(--e)}.logo span{width:var(--w,82px);overflow:hidden;display:flex;justify-content:flex-end;white-space:nowrap;line-height:1.4;transition:width var(--e)}.logo b{font-weight:700;padding-inline-start:11px;flex:none}.small .logo g{transform:rotate(360deg)}.small .logo span{width:0}
+.pop.lg{min-width:150px}.pop.lg a{justify-content:space-between;font-weight:500}.pop.lg .i{width:16px;visibility:hidden}.pop.lg [aria-current] .i{visibility:visible}
+@media(max-width:1140px){.bar nav,.bar .try{display:none}.logo{grid-column:2}.bar .r{grid-column:3}.bar>.w{position:relative}.bar .lang{position:absolute;inset-inline-start:clamp(16px,4vw,60px)}.bar .lang .pop{inset-inline:0 auto}}
+[dir=rtl] :is(#prev,#next) svg{transform:scaleX(-1)}[dir=rtl] .prog i{transform-origin:right}[dir=rtl] h2{line-height:1.45}[dir=rtl] .state{line-height:1.65}[dir=rtl] .how .top h2,[dir=rtl] #privacy h2,#privacy [lang=ar] h2{line-height:1.4}#privacy [lang=ar]{line-height:1.85}#privacy [lang=en]{text-align:left}[hidden]{display:none!important}
+.state{font:400 clamp(27px,3.9vw,50px)/1.42 var(--serif);padding-block:clamp(26px,4vw,54px);max-width:33em}.state b{font-family:var(--sans);font-weight:600}
+.stage{position:relative;background:#141413;color:#faf9f5;border-radius:6px;overflow:hidden;aspect-ratio:2.35/1}.stage video{object-fit:cover;position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+
+.play{position:absolute;right:18px;bottom:18px;background:#30302e;border-color:#4a4946;color:#faf9f5}@media(max-width:700px){.stage{aspect-ratio:1}}
+</style>
+<header class="bar" id="bar"><div class="w"><nav><div class="dd"><button aria-expanded="false"><span data-t>Projects</span><svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><div class="pop" id="popP"></div></div><div class="dd"><button aria-expanded="false"><span data-t>Screens</span><svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><div class="pop two" id="popS"></div></div><div class="dd"><button aria-expanded="false"><span data-t>How we build</span><svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><div class="pop" id="popH"></div></div><div class="dd"><button aria-expanded="false"><span data-t>Privacy</span><svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><div class="pop lg" id="popV"></div></div></nav>
+<a class="logo" dir="ltr" href="#top" aria-label="Marbo"><svg viewBox="-40 -40 80 40" aria-hidden="true"><g><circle r="17"/><path d="M0.0 -24.5L0.0 -37.0M-10.6 -22.1L-16.1 -33.3M-19.2 -15.3L-28.9 -23.1M-23.9 -5.5L-36.1 -8.2M-23.9 5.5L-36.1 8.2M-19.2 15.3L-28.9 23.1M-10.6 22.1L-16.1 33.3M-0.0 24.5L-0.0 37.0M10.6 22.1L16.1 33.3M19.2 15.3L28.9 23.1M23.9 5.5L36.1 8.2M23.9 -5.5L36.1 -8.2M19.2 -15.3L28.9 -23.1M10.6 -22.1L16.1 -33.3" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></g></svg><span><b>Marbo</b></span></a>
+<div class="r"><div class="dd try"><button aria-expanded="false"><span data-t>Try AORM</span><svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><div class="pop" id="popT"></div></div><div class="dd lang"><button aria-expanded="false" aria-label="Language"><span id="lname">English</span><svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><div class="pop lg" id="popL"></div></div><button class="sq" data-search aria-label="Search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.500 16.500 21 21"/></svg></button><button class="sq" id="mopen" aria-label="Menu"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button></div></div></header>
+<main id="top"><div class="w"><h1 class="state" data-t><b>One light. Every project.</b> Marbo is where Marwan Barbood’s apps, tools and games live together.</h1>
+<div class="stage"><video id="cv" muted loop playsinline preload="auto" aria-label="Project logos gather around a rising half sun, which then rolls aside to reveal the name Marbo"></video><button class="sq play" id="play" aria-label="Pause or play the animation"></button></div></div>
+<style>
+section.w{margin-top:clamp(72px,9vw,136px)}.rule{border-block:1px solid var(--line);padding:14px 0;font-weight:600;margin-bottom:26px}.pans{display:flex;gap:10px;height:clamp(420px,40vw,540px)}.pan{flex:1;position:relative;background:var(--tile);color:#141413;border-radius:6px;overflow:hidden;cursor:pointer;transition:flex .55s cubic-bezier(.2,.8,.2,1)}.pan:hover{background:#dedbcf}.pan.on{flex:5;cursor:default;background:var(--tile)}
+.pan>img{position:absolute;top:44%;left:50%;width:min(74%,300px);height:62%;object-fit:contain;transform:translate(-50%,-50%)}.pan.on>img{top:38%}.pan h3{position:absolute;bottom:14px;inset-inline:10px;text-align:center}.pan h3 button{border:0;background:none;padding:0;font-size:15px;font-weight:600;width:100%}.pan .in{display:none;position:absolute;inset-inline:26px;bottom:24px;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.pan.on .in{display:flex}.pan.on h3{display:none}.in b{font-size:26px;display:block}.in p{max-width:38ch}.lk{display:flex;gap:8px;flex-wrap:wrap}.in .btn{background:#141413;color:#faf9f5;border:0}
+@media(max-width:800px){.pans{flex-direction:column;height:auto}.pan{flex:none!important;height:84px}.pan>img{left:auto;inset-inline-start:18px;top:50%;width:64px;height:56px;transform:translateY(-50%)}.pan h3{inset:0 100px 0 18px;inset-inline:100px 18px;display:grid;align-items:center}.pan h3 button{justify-content:flex-start;font-size:18px}.pan.on{height:400px}.pan.on>img{inset-inline:0;margin:auto;top:32%;width:200px;height:190px}}
+.how>.w{display:block}.how .top{display:grid;grid-template-columns:1fr 1fr;gap:20px 60px;margin-bottom:46px}.how .top p{font:400 21px/1.65 var(--serif)}.how .top h2{font:600 clamp(32px,4.600vw,58px)/1.16 var(--sans)}.how ul{list-style:none;margin:0;padding:22px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);gap:28px}.how li p{color:var(--dim);margin-top:6px}.how h3{font-size:18px}@media(max-width:900px){.how ul{grid-template-columns:1fr 1fr}}@media(max-width:640px){.how .top,.how ul{grid-template-columns:1fr}}
+</style>
+<section class="w"><div class="rule" data-t>Every project under Marbo</div><div class="pans" id="pans"></div></section>
+<style>
+.fan{background:#141413;color:#faf9f5;padding-block:clamp(48px,6vw,88px);overflow:hidden}.fan .w{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(26px,3.500vw,50px)}.ctl{display:flex;align-items:center;gap:14px;font-variant-numeric:tabular-nums}.ctl button{background:#30302e;border-color:#4a4946}
+.deck{--W:min(76vw,640px);position:relative;height:calc(var(--W)*.625 + 100px)}.win{position:absolute;left:50%;top:10px;width:var(--W);margin-left:calc(var(--W)/-2);aspect-ratio:1.6;border:1px solid #4a4946;border-radius:14px;padding:0;overflow:hidden;background:#262624;box-shadow:0 20px 60px #000a;transform:translateX(calc(var(--d)*min(19vw,270px))) translateY(calc(var(--a)*22px)) rotate(calc(var(--d)*6deg)) scale(calc(1 - var(--a)*.09));transition:transform 1.1s cubic-bezier(.65,0,.2,1),opacity .6s,filter .8s}.win.on img{animation:zoom 6s ease-out both}@keyframes zoom{to{transform:scale(1.06)}}.prog{width:min(260px,50vw);height:3px;border-radius:3px;background:#3d3d3a;margin:0 auto 26px;overflow:hidden}.prog i{display:block;height:100%;background:#faf9f5;transform-origin:left;transform:scaleX(0)}.deck{touch-action:pan-y}.win img{width:100%;height:100%;object-fit:cover;display:block}.win:not(.on){filter:brightness(.6)}.win:hover:not(.on){filter:brightness(.8)}
+.now{display:flex;align-items:center;justify-content:center;gap:18px;padding-inline:18px}.now .tile{width:58px;height:58px}.now p{color:#b0aea5}.now .btn{background:#faf9f5;color:#141413;border:0}@media(max-width:640px){.now{flex-wrap:wrap}.now>div:nth-child(2){flex:1}.now .btn{width:100%}}
+</style>
+<section class="fan" id="screens"><div class="w"><h2 data-t>See them running</h2><div class="ctl"><button class="sq" id="prev" aria-label="Previous"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="sq" id="reel" aria-label="Pause or play the screens"></button><span id="cnt" dir="ltr"></span><button class="sq" id="next" aria-label="Next"><svg class="i" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div><div class="deck" id="deck"></div><div class="prog" aria-hidden="true"><i id="bar2"></i></div><div class="now" id="now" aria-live="polite"></div></section>
+<section class="how" id="how"><div class="w"><div class="top"><h2 data-t>How we build every project</h2><div><p data-t>Each project keeps its own name and logo. These four rules are the same in all of them.</p><br><button class="btn" data-search data-t>Find a project</button></div></div><ul>
+<li><h3 data-t>You get it right away</h3><p data-t>Open a project and you know what it does.</p></li>
+<li><h3 data-t>One job comes first</h3><p data-t>The main job has to work well before we add anything.</p></li>
+<li><h3 data-t>Nothing to install</h3><p data-t>Every project opens from a link in your browser.</p></li>
+<li><h3 data-t>Clear about your data</h3><p data-t><button class="lnk" data-priv>See what we store</button> and what stays on your device.</p></li></ul></div></section>
+<style>
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:clamp(26px,3.5vw,46px)}.new{position:relative;background:var(--card);border-radius:16px;padding:clamp(20px,2vw,30px);display:flex;flex-direction:column;min-height:440px}.new .t{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.new .t .tile{width:84px;height:84px;border-radius:18px}.new .more{min-height:32px;border-radius:99px;background:var(--btn);letter-spacing:2px}.new p{margin:6px 0 24px}.new dl{margin:auto 0 16px}.new dl div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-block:10px}.new dt{font-weight:500}.new dd{margin:0;color:var(--dim);text-align:end}.new .pop{top:112px;inset-inline:auto 20px}
+@media(max-width:940px){.three{grid-template-columns:1fr}.new{min-height:380px}}
+</style>
+<section class="w" id="start"><h2 data-t>Where do you want to start?</h2><div class="three" id="three"></div></section>
+</main>
+<style>
+footer{background:#141413;color:#faf9f5;padding-block:clamp(48px,6vw,80px) 0;margin-top:clamp(72px,9vw,136px);overflow:hidden}.ft{display:grid;grid-template-columns:.8fr 1.8fr 1fr;gap:40px 70px}.ft>div>svg{width:76px;fill:currentColor}.ft p{color:#b0aea5;max-width:36ch}.ft h3{font-size:16px}.acc{border-top:1px solid #3d3d3a}.acc:last-child{border-bottom:1px solid #3d3d3a}.acc>button{width:100%;justify-content:space-between;background:none;border:0;border-radius:0;padding:0 2px;min-height:50px;font-size:16px;color:#d1cfc5}.acc>button:hover{color:#faf9f5}.acc .i{width:15px;transition:transform .35s}.acc>[aria-expanded=true] .i{transform:rotate(180deg)}.acb{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .45s cubic-bezier(.2,.85,.2,1),visibility 0s .4s}[aria-expanded=true]+.acb{grid-template-rows:1fr;visibility:visible;transition-delay:0s}.acb>div{overflow:hidden;display:flex;flex-wrap:wrap;gap:0 24px}.acb a{padding-block:10px;opacity:0;transform:translateY(-10px);transition:opacity .3s,transform .4s}[aria-expanded=true]+.acb a{opacity:1;transform:none;transition-delay:.12s}
+.end{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;margin-top:clamp(44px,5vw,72px);padding-block:26px;border-top:1px solid #3d3d3a}.end .mail{font:500 clamp(20px,2.600vw,32px)/1.4 var(--serif);overflow-wrap:anywhere}.end .pv{background:none;border-color:#4a4946;margin-inline-start:auto}.end .pv:hover{background:#30302e}#privacy{background:var(--bg);color:var(--ink)}#privacy .hd{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding-block:16px;z-index:1}#privacy .hd svg:not(.i){width:46px;fill:currentColor}#privacy .tx{max-width:760px;margin:auto;padding-block:clamp(20px,4vw,56px) 90px}#privacy h2{font:600 clamp(32px,4.6vw,56px)/1.16 var(--sans);margin-bottom:18px}#privacy .lead{font:400 21px/1.6 var(--serif)}#privacy h3{margin:34px 0 6px;font-size:20px}#privacy ul{list-style:none;margin:14px 0 0;padding:0}#privacy li{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-block:11px}#privacy .up{color:var(--dim);margin-top:34px}.lnk{background:none;border:0;border-radius:4px;padding:0;min-height:0;font:inherit;text-decoration:underline;text-underline-offset:4px;display:inline}.lnk:hover{background:none}
+.soc{display:flex;gap:26px;align-items:center}.soc svg{width:24px;height:24px;display:block;fill:#fff}
+@media(max-width:860px){.ft{grid-template-columns:1fr}}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;overflow:auto}
+#menu{background:#141413;color:#faf9f5}#menu .w{display:grid;grid-template-columns:1fr 1fr;gap:40px 80px;padding-block:22px 60px}#menu .x{grid-column:1/-1;display:flex;justify-content:flex-end}#menu .x button,#search .x{background:#30302e;border-color:#4a4946;color:#faf9f5}#menu nav{align-self:start}#menu nav>a,#menu .acc>button{font:600 clamp(28px,3.400vw,42px)/1.5 var(--sans);text-decoration:none;color:#87867f;display:flex;min-height:62px;padding:0;align-items:center}#menu .acc{border:0}#menu .acc .i{width:22px}#menu nav>a:hover,#menu .acc>button:hover{color:#faf9f5;background:none}#menu .acb a{font-size:19px}dialog[open]:not(.bye){animation:drop .55s cubic-bezier(.2,.85,.2,1)}dialog::backdrop{background:none}dialog.bye{animation:lift .5s cubic-bezier(.6,0,.8,.15) .1s both;pointer-events:none}@keyframes lift{from{clip-path:inset(0)}to{clip-path:inset(0 0 100% 0)}}#menu.bye nav>*,.bye .feat>*{animation:rise .3s cubic-bezier(.6,0,.8,.3) both;animation-delay:calc((7 - var(--n,0))*28ms)}@keyframes rise{to{opacity:0;transform:translateY(-22px)}}@keyframes drop{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}#menu[open]:not(.bye) nav>*,#menu:not(.bye) .feat>*{animation:fall .55s cubic-bezier(.2,.85,.2,1) both;animation-delay:calc(.12s + var(--n,0)*60ms)}@keyframes fall{from{opacity:0;transform:translateY(-22px)}}:is(#menu nav,.feat)>:nth-child(2){--n:1}:is(#menu nav,.feat)>:nth-child(3){--n:2}:is(#menu nav,.feat)>:nth-child(4){--n:3}#menu nav>:nth-child(5){--n:4}#menu nav>:nth-child(6){--n:5}#menu nav>:nth-child(7){--n:6}#menu nav>:nth-child(8){--n:7}#privacy h2{outline:0}.feat{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:start}.feat a:first-child{grid-column:1/-1}.feat a:first-child .tile{aspect-ratio:2.8}.feat a{text-decoration:none;font-weight:600}.feat .tile{border-radius:4px;aspect-ratio:1.35;margin-bottom:8px}.feat .tile img{width:58%;height:66%}@media(max-width:760px){#menu .w{grid-template-columns:1fr}}
+#search{background:var(--bg);color:var(--ink)}#search .hd{display:flex;gap:10px;justify-content:flex-end;padding-block:16px}#search input{flex:0 1 460px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:inherit;font:400 17px var(--sans);padding:0 16px}
+.sb{display:grid;grid-template-columns:1.5fr 1fr;gap:30px 60px;align-items:center;padding-bottom:40px}.ring{position:relative;width:min(100%,66vh);aspect-ratio:1;margin:auto}.orb{position:absolute;inset:0;animation:sp 70s linear infinite}.ring:hover .orb,.ring:hover .orb a,.ring:focus-within .orb,.ring:focus-within .orb a{animation-play-state:paused}@keyframes sp{to{transform:rotate(360deg)}}.orb>div{position:absolute;width:21%;aspect-ratio:1;translate:-50% -50%}.orb a{display:block;width:100%;height:100%;text-decoration:none;text-align:center;font-weight:600;font-size:14px;white-space:nowrap;animation:sp 70s linear infinite reverse;transition:opacity .3s}.orb a.off{opacity:.13}.orb .tile{width:100%;height:100%;border-radius:22%;transition:scale .3s;margin-bottom:6px}.orb a:hover .tile{scale:1.08}.ring>svg{position:absolute;inset:0;margin:auto;width:20%;fill:var(--ink)}
+#hits a{display:flex;align-items:center;gap:14px;padding:9px;border-radius:12px;text-decoration:none;font-weight:600}#hits a:hover,#hits a.on{background:var(--btn)}#hits .tile{width:50px;height:50px}#hits small{display:block;font-weight:400;font-size:14px;color:var(--dim)}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}@media(max-width:760px){.sb{grid-template-columns:1fr}.ring{width:min(100%,360px)}}
+</style>
+<footer id="contact"><div class="w ft"><div><svg viewBox="-40 -40 80 40" aria-hidden="true"><g><circle r="17"/><path d="M0.0 -24.5L0.0 -37.0M-10.6 -22.1L-16.1 -33.3M-19.2 -15.3L-28.9 -23.1M-23.9 -5.5L-36.1 -8.2M-23.9 5.5L-36.1 8.2M-19.2 15.3L-28.9 23.1M-10.6 22.1L-16.1 33.3M-0.0 24.5L-0.0 37.0M10.6 22.1L16.1 33.3M19.2 15.3L28.9 23.1M23.9 5.5L36.1 8.2M23.9 -5.5L36.1 -8.2M19.2 -15.3L28.9 -23.1M10.6 -22.1L16.1 -33.3" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></g></svg></div><div id="foot"></div><div><h3 data-t>About Marbo</h3><p data-t>Marwan Barbood started Marbo to give his projects one home. Each one keeps its own name.</p></div></div><div class="w"><div class="end"><a class="mail" dir="ltr" href="mailto:welcome.marbo@gmail.com">welcome.marbo@gmail.com</a><button class="pv" data-priv data-t>Privacy</button><div class="soc" id="soc"></div></div></div></footer>
+<dialog id="menu" aria-label="Menu"><div class="w"><div class="x"><button class="sq" data-close aria-label="Close"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><nav><a href="#top" data-t>Home</a><div class="acc"><button aria-expanded="false"><span data-t>Projects</span><svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><div class="acb"><div id="mP"></div></div></div><div class="acc"><button aria-expanded="false"><span data-t>Try AORM</span><svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><div class="acb"><div id="mT"></div></div></div><a href="#screens" data-t>Screens</a><a href="#how" data-t>How we build</a><div class="acc"><button aria-expanded="false"><span data-t>Privacy</span><svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><div class="acb"><div id="mV"></div></div></div><div class="acc"><button aria-expanded="false"><span data-t>Language</span><svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><div class="acb"><div id="mL"></div></div></div><a href="#contact" data-t>Contact</a></nav><div class="feat" id="feat"></div></div></dialog>
+<dialog id="search" aria-label="Search"><div class="w"><div class="hd"><input id="q" type="search" autocomplete="off"><button class="sq x" data-close aria-label="Close"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="sb"><div class="ring" id="ring"></div><div><b data-t>Quick picks</b><div class="chips" id="chips"></div><div id="hits"></div></div></div></div></dialog>
+<dialog id="privacy" aria-label="Privacy"><div class="w"><div class="hd"><svg viewBox="-40 -40 80 40" aria-hidden="true"><g><circle r="17"/><path d="M0.0 -24.5L0.0 -37.0M-10.6 -22.1L-16.1 -33.3M-19.2 -15.3L-28.9 -23.1M-23.9 -5.5L-36.1 -8.2M-23.9 5.5L-36.1 8.2M-19.2 15.3L-28.9 23.1M-10.6 22.1L-16.1 33.3M-0.0 24.5L-0.0 37.0M10.6 22.1L16.1 33.3M19.2 15.3L28.9 23.1M23.9 5.5L36.1 8.2M23.9 -5.5L36.1 -8.2M19.2 -15.3L28.9 -23.1M10.6 -22.1L16.1 -33.3" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></g></svg><button class="sq" data-close aria-label="Close"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="tx" lang="en" dir="ltr"><h2 tabindex="-1">Privacy</h2>
+<p class="lead">You can look around this site without telling us who you are. It has no accounts, forms, cookies, ads or trackers.</p>
+<h3>When you visit</h3><p>GitHub Pages hosts this site and may log your IP address and the time of your visit, to keep the site running and secure. Its servers may be outside Saudi Arabia. Your browser remembers which language you pick, and that choice never reaches us.</p>
+<h3>When you email us</h3><p>We get your email address and whatever you write, and we use them only to reply. Our mailbox is on Gmail, so Google stores the message. We don’t sell or share it, and we delete it when you ask.</p>
+<h3>When you open a project</h3><p>Each project stores different things, so each one has its own policy:</p><ul class="pvl"></ul>
+<h3>Your rights</h3><p>Under the Saudi Personal Data Protection Law you can ask to see your data, get a copy, correct it or have it deleted. Write to <a href="mailto:welcome.marbo@gmail.com">welcome.marbo@gmail.com</a> and we’ll reply within 30 days.</p>
+<h3>Who we are</h3><p>Marwan Barbood runs Marbo and is responsible for this site. If this policy changes, we update it here with a new date.</p>
+<p class="up">Last updated: 27 December 2026</p></div>
+<div class="tx" lang="ar" dir="rtl" hidden><h2 tabindex="-1">الخصوصية</h2>
+<p class="lead">يمكنك تصفح هذا الموقع دون أن تعرّفنا بنفسك. لا توجد فيه حسابات ولا نماذج ولا ملفات تعريف ارتباط ولا إعلانات ولا أدوات تتبع.</p>
+<h3>عندما تزور الموقع</h3><p>الموقع مستضاف على GitHub Pages، وقد تسجل الاستضافة عنوان الإنترنت (IP) ووقت زيارتك، لتشغيل الموقع وحمايته. وقد تكون خوادمها خارج المملكة العربية السعودية. ويتذكر متصفحك اللغة التي تختارها، ولا يصلنا هذا الاختيار.</p>
+<h3>عندما تراسلنا</h3><p>يصلنا بريدك الإلكتروني وما تكتبه، ونستخدمهما للرد عليك فقط. بريدنا على Gmail، ولذلك تُحفظ الرسالة لدى Google. لا نبيع رسالتك ولا نشاركها، ونحذفها متى طلبت.</p>
+<h3>عندما تفتح أحد المشاريع</h3><p>يحفظ كل مشروع بيانات مختلفة، ولذلك لكل مشروع سياسته:</p><ul class="pvl"></ul>
+<h3>حقوقك</h3><p>يحق لك بموجب نظام حماية البيانات الشخصية السعودي أن تطلع على بياناتك، أو تحصل على نسخة منها، أو تصححها، أو تطلب حذفها. راسلنا على <a dir="ltr" href="mailto:welcome.marbo@gmail.com">welcome.marbo@gmail.com</a> ونرد عليك خلال 30 يوماً.</p>
+<h3>من نحن</h3><p>يدير مروان باربود ماربو، وهو المسؤول عن هذا الموقع. إذا تغيرت هذه السياسة نحدّثها هنا مع التاريخ الجديد.</p>
+<p class="up">آخر تحديث: 27 ديسمبر 2026</p></div></div></dialog>
+<script>{
+/* Paste each account's link between the quotes; the icon becomes clickable. */
+const SOCIAL={x:'',instagram:'',youtube:'',tiktok:''};
+const P=[
+{k:'chat',ar:{b:'ابدأ المحادثة',d:'تحدث مع ذكاء اصطناعي يتذكر ما قلته له من قبل.'},l:'png',f:1,n:'AORM Chat',b:'Start chatting',d:'Chat with an AI that remembers what you told it before.',u:'my-aorm.marwanbarbood.com'},
+{k:'apps',ar:{b:'ابنِ تطبيقك',d:'صِف التطبيق الذي تريده، فيُبنى لك وتشاركه برابط.'},l:'png',f:1,n:'AORM Apps',b:'Build an app',d:'Describe the app you want. It gets built, and you share the link.',u:'my-aorm-apps.marwanbarbood.com'},
+{k:'cut',ar:{b:'عدّل فيديو',d:'عدّل فيديوهاتك من المتصفح مباشرة.'},l:'png',f:1,n:'AORM Cut',b:'Edit a video',d:'Edit your videos right in the browser.',u:'aorm-cut.marwanbarbood.com'},
+{k:'procret',ar:{b:'أنشئ صفحتك',d:'اجمع كل روابطك وحساباتك في صفحة واحدة مجانية.',r:[['السعر','مجاني'],['صفحتك','رابط واحد قصير']]},l:'svg',w:'tools links أدوات روابط',n:'PROCRET',b:'Make your page',d:'Put all your links and accounts on one free page.',u:'procret.marwanbarbood.com',r:[['Price','Free'],['Your page','One short link']]},
+{k:'bulbul',ar:{n:'بلبل',b:'العب بلبل',d:'لعبة أسئلة عربية تجمع العائلة والأصدقاء.',r:[['طريقة اللعب','بالإنترنت وبدونه'],['الأجهزة','الجوال والآيباد والكمبيوتر']]},l:'png',w:'games ألعاب bulbul بلبل',n:'Bulbul',b:'Play Bulbul',d:'An Arabic quiz game to play with family and friends.',u:'bulbul.marwanbarbood.com',r:[['Ways to play','Online and offline'],['Devices','Phone, iPad and computer']]}];
+const A=P.filter(p=>p.f),R=P.filter(p=>!p.f),AO={k:'chat',l:'png',n:'AORM',ar:{d:'ثلاثة تطبيقات في عائلة واحدة: تحدث مع الذكاء الاصطناعي، أو ابنِ تطبيقاً، أو عدّل فيديو.'},d:'Three apps in one family: chat with AI, build an app or edit a video.'};
+/* language: English text is the key; #ar or #en in the address picks one */
+const AR={"Projects": "المشاريع",
+"Screens": "الشاشات",
+"How we build": "كيف نبني",
+"Privacy": "الخصوصية",
+"Try AORM": "جرّب AORM",
+"Language": "اللغة",
+"Home": "الرئيسية",
+"Contact": "تواصل معنا",
+"Search": "البحث",
+"Menu": "القائمة",
+"Close": "إغلاق",
+"Previous": "السابق",
+"Next": "التالي",
+"Pause or play the animation": "إيقاف المقطع أو تشغيله",
+"Pause or play the screens": "إيقاف الشاشات أو تشغيلها",
+"Other projects": "مشاريع أخرى",
+"Project logos gather around a rising half sun, which then rolls aside to reveal the name Marbo": "شعارات المشاريع تجتمع حول نصف شمس تشرق، ثم تتدحرج الشمس ويظهر اسم Marbo",
+"<b>One light. Every project.<\/b> Marbo is where Marwan Barbood’s apps, tools and games live together.": "<b>نور واحد. لكل المشاريع.<\/b> في ماربو تجتمع تطبيقات مروان باربود وأدواته وألعابه.",
+"Every project under Marbo": "كل مشاريع ماربو",
+"See them running": "شاهدها وهي تعمل",
+"How we build every project": "كيف نبني كل مشروع",
+"Each project keeps its own name and logo. These four rules are the same in all of them.": "لكل مشروع اسمه وشعاره، وهذه القواعد الأربع ثابتة فيها كلها.",
+"Find a project": "ابحث عن مشروع",
+"You get it right away": "واضح من أول نظرة",
+"Open a project and you know what it does.": "تفتح المشروع فتعرف ماذا يقدّم لك.",
+"One job comes first": "المهمة الأساسية أولاً",
+"The main job has to work well before we add anything.": "لا نضيف شيئاً قبل أن تعمل المهمة الأساسية جيداً.",
+"Nothing to install": "بدون تثبيت",
+"Every project opens from a link in your browser.": "كل مشروع يفتح من رابط في متصفحك.",
+"Clear about your data": "وضوح في بياناتك",
+"<button class=\"lnk\" data-priv=\"\">See what we store<\/button> and what stays on your device.": "<button class=\"lnk\" data-priv>اعرف ما نحفظه<\/button> وما يبقى على جهازك.",
+"Where do you want to start?": "من أين تحب أن تبدأ؟",
+"About Marbo": "عن ماربو",
+"Marwan Barbood started Marbo to give his projects one home. Each one keeps its own name.": "أسّس مروان باربود ماربو ليجمع مشاريعه في بيت واحد، ويحتفظ كل مشروع باسمه.",
+"Quick picks": "اختيارات سريعة",
+"Search Marbo": "ابحث في ماربو",
+"Open": "افتح",
+"Read its policy": "اقرأ سياسته",
+"Tools": "أدوات",
+"Games": "ألعاب",
+"Links": "روابط",
+"No project matches. Try “games” or “tools”.": "لا يوجد مشروع مطابق. جرّب «ألعاب» أو «أدوات»."};
+const pick=x=>x==='ar'||x==='en'?x:null;let saved=null;try{saved=localStorage.getItem('marbo.lang')}catch{}
+let L=pick(location.hash.slice(1))||pick(saved)||(/^ar/i.test(navigator.language)?'ar':'en');
+const t=k=>L==='ar'?AR[k]??k:k,g=(p,k)=>L==='ar'&&p.ar?.[k]||p[k],SG=()=>L==='ar'?-1:1;
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const img=p=>`<img src="img/l-${p.k}.${p.l}" alt="">`,tile=p=>`<span class="tile">${img(p)}</span>`,url=p=>`https://${p.u}`,link=p=>`<a href="${url(p)}">${tile(p)}${g(p,'n')}</a>`,plain=p=>`<a href="${url(p)}">${g(p,'n')}</a>`;
+const pp=on=>`<svg class="i" viewBox="0 0 24 24"><path d="${on?'M8 5v14M16 5v14':'M7 4l13 8-13 8z'}"/></svg>`,CH='<svg class="i" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg>';
+/* banner film: a wide cut, and a square cut laid out for phones */
+const cv=$('cv'),phone=matchMedia('(max-width:700px)');let seen=false,run=!still;
+const cutFor=()=>{const n=phone.matches?'square':'wide';cv.poster=`video/banner-${n}.jpg`;cv.src=`video/banner-${n}.mp4`;sync()};
+function sync(){if(run&&seen)cv.play().catch(()=>{});else cv.pause()}
+$('play').innerHTML=pp(run);$('play').onclick=()=>{run=!run;$('play').innerHTML=pp(run);sync()};
+cutFor();phone.addEventListener('change',cutFor);
+const LG=[['ar','العربية'],['en','English']],OK='<svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>';
+function words(){const h=document.documentElement;h.lang=L;h.dir=L==='ar'?'rtl':'ltr';
+all('[data-t]').forEach(e=>{e.dataset.t||=e.innerHTML;e.innerHTML=t(e.dataset.t)});all('[aria-label]').forEach(e=>{const k=e.dataset.a||e.getAttribute('aria-label');if(AR[k]){e.dataset.a=k;e.setAttribute('aria-label',t(k))}});
+$('lname').textContent=LG.find(x=>x[0]===L)[1];
+$('popV').innerHTML=LG.map(([k,n])=>`<a href="#privacy" lang="${k}" data-pl="${k}">${n}</a>`).join('');$('mV').innerHTML=$('popV').innerHTML;
+$('popL').innerHTML=LG.map(([k,n])=>`<a href="#${k}" lang="${k}" data-l="${k}"${k===L?' aria-current="true"':''}>${n}${OK}</a>`).join('');$('mL').innerHTML=LG.map(([k,n])=>`<a href="#${k}" lang="${k}" data-l="${k}">${n}</a>`).join('');
+/* menus */
+$('popP').innerHTML=R.map(link).join('');$('popT').innerHTML=A.map(link).join('');
+$('popS').innerHTML=P.map((p,i)=>`<a href="#screens" data-s="${i}"><img class="th" src="img/${p.k}.jpg" alt="">${g(p,'n')}</a>`).join('');
+$('popH').innerHTML=all('#how h3').map((h,i)=>{h.id='how-'+(i+1);return`<a href="#how-${i+1}">${h.textContent}</a>`}).join('');
+$('mP').innerHTML=R.map(plain).join('');$('mT').innerHTML=A.map(plain).join('');
+$('feat').innerHTML=`<a href="#pans" data-p="0">${tile(AO)}AORM</a>`+R.map(p=>`<a href="${url(p)}">${tile(p)}${g(p,'n')}</a>`).join('');
+/* cards */
+$('three').innerHTML=[AO,P[4],P[3]].map(p=>{const o=p===AO?R:P.filter(x=>!x.f&&x!==p);return`<article class="new"><div class="t">${tile(p)}<button class="more" aria-expanded="false" aria-label="${t('Other projects')}">•••</button></div><div class="pop">${o.map(link).join('')}</div><h3>${g(p,'n')}</h3><p>${g(p,'d')}</p><dl>${p===AO?A.map(a=>`<div><dt>${a.n}</dt><dd><a href="${url(a)}">${t('Open')}</a></dd></div>`).join(''):g(p,'r').map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('')}</dl><a class="btn" href="${url(p===AO?A[0]:p)}">${g(p===AO?A[0]:p,'b')}</a></article>`}).join('');
+}
+words();
+/* screens reel */
+let front=0,play=!still,near=false,el=0,pt=0;const STEP=3400,deck=$('deck');
+deck.innerHTML=P.map((p,i)=>`<button class="win" data-i="${i}" aria-label="${g(p,'n')}"><img src="img/${p.k}.jpg" alt="" draggable="false"></button>`).join('');
+const wins=[...deck.children];
+function put(e,d){const a=Math.abs(d);e.style.setProperty('--d',d*SG());e.style.setProperty('--a',a);e.style.zIndex=9-a;e.style.opacity=a>2?0:1}
+function reel(){wins.forEach((e,i)=>{const n=P.length;let d=(i-front+n)%n;if(d>n/2)d-=n;const o=e._to;e._to=d;clearTimeout(e._t);
+if(o!==undefined&&Math.abs(d-o)>2){put(e,o<0?-3:3);e._t=setTimeout(()=>{e.style.transition='none';put(e,d>0?3:-3);e.offsetWidth;e.style.transition='';put(e,d)},480)}else put(e,d);
+e.classList.toggle('on',!d);e.tabIndex=0});const p=P[front];$('cnt').textContent=`${front+1} / ${P.length}`;$('now').innerHTML=`${tile(p)}<div><h3>${g(p,'n')}</h3><p>${g(p,'d')}</p></div><a class="btn" href="${url(p)}">${g(p,'b')}</a>`;el=0}
+const show=i=>{front=(i+P.length)%P.length;reel()};reel();
+function tick(T){const dt=Math.min(T-pt,100);pt=T;if(play&&near){el+=dt;if(el>=STEP)show(front+1)}$('bar2').style.transform=`scaleX(${el/STEP})`;if(near)requestAnimationFrame(tick)}
+$('reel').innerHTML=pp(play);$('reel').onclick=()=>{play=!play;$('reel').innerHTML=pp(play);$('now').setAttribute('aria-live',play?'off':'polite')};$('now').setAttribute('aria-live',play?'off':'polite');
+$('prev').onclick=()=>show(front-1);$('next').onclick=()=>show(front+1);
+let sx=null,moved=false;deck.onpointerdown=e=>{sx=e.clientX;moved=false};deck.onpointerup=e=>{if(sx!==null&&Math.abs(e.clientX-sx)>45){moved=true;show(front+(e.clientX<sx?1:-1)*SG())}sx=null};
+deck.onclick=e=>{const b=e.target.closest('.win');if(b&&!moved)show(+b.dataset.i);moved=false};
+/* logo panels */
+const q=$('q');let pan=0;const Q=[AO,...R];
+function rest(){$('pans').innerHTML=Q.map((p,i)=>`<div class="pan" data-i="${i}">${img(p)}<h3><button>${g(p,'n')}</button></h3><div class="in"><div><b>${g(p,'n')}</b><p>${g(p,'d')}</p></div><div class="lk">${p===AO?A.map(a=>`<a class="btn" href="${url(a)}">${a.n.slice(5)}</a>`).join(''):`<a class="btn" href="${url(p)}">${g(p,'b')}</a>`}</div></div></div>`).join('');
+dPan(pan);
+/* footer */
+$('foot').innerHTML=[[t('Projects'),R],['AORM',A]].map(([n,l],i)=>`<div class="acc"><button aria-expanded="${!i}">${n}${CH}</button><div class="acb"><div>${l.map(plain).join('')}</div></div></div>`).join('');
+/* search ring */
+$('ring').innerHTML=`<svg viewBox="-40 -40 80 40" aria-hidden="true"><g><circle r="17"/><path d="M0.0 -24.5L0.0 -37.0M-10.6 -22.1L-16.1 -33.3M-19.2 -15.3L-28.9 -23.1M-23.9 -5.5L-36.1 -8.2M-23.9 5.5L-36.1 8.2M-19.2 15.3L-28.9 23.1M-10.6 22.1L-16.1 33.3M-0.0 24.5L-0.0 37.0M10.6 22.1L16.1 33.3M19.2 15.3L28.9 23.1M23.9 5.5L36.1 8.2M23.9 -5.5L36.1 -8.2M19.2 -15.3L28.9 -23.1M10.6 -22.1L16.1 -33.3" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></g></svg><div class="orb">${P.map((p,i)=>{const a=i/P.length*6.2832-1.5708;return`<div style="left:${50+36*Math.cos(a)}%;top:${50+36*Math.sin(a)}%"><a href="${url(p)}" data-i="${i}">${tile(p)}${g(p,'n')}</a></div>`}).join('')}</div>`;
+q.placeholder=t('Search Marbo');$('chips').innerHTML=['AORM','Tools','Games','Links'].map(x=>`<button>${t(x)}</button>`).join('');
+all('.pvl').forEach(u=>{const k=u.closest('[lang]').lang,o=L;L=k;u.innerHTML=P.map(p=>`<li><b>${g(p,'n')}</b><a href="${url(p)}/privacy.html">${t('Read its policy')}</a></li>`).join('');L=o})}
+function dPan(i){pan=i;[...$('pans').children].forEach((e,j)=>{e.classList.toggle('on',i===j);e.querySelector('button').setAttribute('aria-expanded',i===j)})}
+$('pans').onclick=e=>{const b=e.target.closest('.pan');if(b&&!e.target.closest('a'))dPan(+b.dataset.i)};
+const IC={x:['X','<path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>'],
+instagram:['Instagram','<g fill="none" stroke="#fff" stroke-width="2.2"><rect x="1.500" y="1.500" width="21" height="21" rx="6"/><circle cx="12" cy="12" r="5"/></g><circle cx="18" cy="6" r="1.500"/>'],
+youtube:['YouTube','<path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.070 0 12 0 12s0 3.930.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.930 24 12 24 12s0-3.930-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>'],
+tiktok:['TikTok','<path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>']};
+$('soc').innerHTML=Object.entries(IC).map(([k,[n,d]])=>{const g=`<svg viewBox="0 0 24 24" role="img" aria-label="${n}">${d}</svg>`;return SOCIAL[k]?`<a href="${SOCIAL[k]}">${g}</a>`:`<span>${g}</span>`}).join('');
+/* search: one logo per site */
+let sel=0,hits=P;
+function dHits(){const v=q.value.trim().toLowerCase();hits=P.filter(p=>[p.n,p.d,p.ar.d,p.w||'',p.k==='cut'?'tools أدوات':''].join(' ').toLowerCase().includes(v));sel=Math.max(0,Math.min(sel,hits.length-1));$('hits').innerHTML=hits.map((p,i)=>`<a href="${url(p)}" class="${v&&i===sel?'on':''}">${tile(p)}<span>${g(p,'n')}<small>${g(p,'d')}</small></span></a>`).join('')||`<p>${t('No project matches. Try “games” or “tools”.')}</p>`;all('.orb a').forEach(e=>e.classList.toggle('off',!hits.includes(P[e.dataset.i])))}
+const find=()=>{if($('search').open)return;q.value='';dHits();$('search').showModal();q.focus()};
+q.oninput=()=>{sel=0;dHits()};q.onkeydown=e=>{const d={ArrowDown:1,ArrowUp:-1}[e.key];if(d&&hits.length){e.preventDefault();sel=(sel+d+hits.length)%hits.length;dHits()}if(e.key==='Enter'&&hits.length)$('hits').children[sel].click()};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b){q.value=b.textContent;sel=0;dHits()}};
+/* privacy: a panel inside this page; #privacy in the address opens it */
+const priv=(k=L)=>{const d=$('privacy');if(d.open)return;d.dir=k==='ar'?'rtl':'ltr';let h;d.querySelectorAll('.tx').forEach(x=>{x.hidden=x.lang!==k;if(!x.hidden)h=x.querySelector('h2')});d.showModal();d.scrollTop=0;h.focus({preventScroll:true})};
+const speak=k=>{L=k;try{localStorage.setItem('marbo.lang',k)}catch{}words();rest();reel();wins.forEach((e,i)=>e.setAttribute('aria-label',g(P[i],'n')));dHits();fit()};
+rest();if(location.hash==='#privacy')priv();
+/* closing plays the opening in reverse, then really closes */
+const gone=d=>{if(!d.open||d.classList.contains('bye'))return;if(still)return d.close();d.classList.add('bye');d._t=setTimeout(()=>d.close(),600)};
+all('dialog').forEach(d=>{d.addEventListener('cancel',e=>{if(e.target===d){e.preventDefault();gone(d)}});d.addEventListener('close',()=>{clearTimeout(d._t);d.classList.remove('bye')})});
+/* events */
+const shut=x=>all('.pop.on').forEach(p=>{if(p!==x){p.classList.remove('on');p.parentElement.querySelector('[aria-expanded]').setAttribute('aria-expanded','false')}});
+document.addEventListener('click',e=>{const c=s=>e.target.closest(s),b=c('.dd>button,.more');
+if(b){const p=b.matches('.more')?b.closest('.new').querySelector('.pop'):b.nextElementSibling;shut(p);b.setAttribute('aria-expanded',p.classList.toggle('on'))}else if(!c('.pop')||c('.pop a'))shut();
+const k=c('.acc>button');if(k)k.setAttribute('aria-expanded',k.getAttribute('aria-expanded')!=='true');
+const s=c('[data-s]');if(s)show(+s.dataset.s);const p=c('[data-p]');if(p)dPan(+p.dataset.p);
+if(c('[data-try]')){dPan(0);$('pans').scrollIntoView({block:'center'})}
+if(c('[data-search]'))find();if(c('[data-priv]'))priv();const v=c('[data-pl]');if(v){e.preventDefault();gone($('menu'));priv(v.dataset.pl)}const l=c('[data-l]');if(l){e.preventDefault();gone($('menu'));speak(l.dataset.l)}if(c('[data-close]'))gone(c('dialog'));if(c('#menu a[href^="#"]'))gone($('menu'))});
+$('mopen').onclick=()=>$('menu').showModal();
+addEventListener('keydown',e=>{if(e.key==='Escape')shut();if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();find()}});
+const nm=document.querySelector('.logo b'),fit=()=>nm.parentElement.style.setProperty('--w',nm.offsetWidth+1+'px');fit();document.fonts?.ready.then(fit);
+const roll=()=>{const b=$('bar').classList;if(scrollY>110)b.add('small');else if(scrollY<50)b.remove('small')};roll();addEventListener('scroll',roll,{passive:true});
+const io=new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;sync()});io.observe(cv);
+const io2=new IntersectionObserver(e=>{const n=e.at(-1).isIntersecting;if(n&&!near){near=true;requestAnimationFrame(T=>{pt=T;tick(T)})}near=n},{threshold:.25});io2.observe(deck);
+}</script></body></html>
