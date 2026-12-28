@@ -86,17 +86,17 @@ dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-
 <h3>When you visit</h3><p>GitHub Pages hosts this site and may log your IP address and the time of your visit, to keep the site running and secure. Its servers may be outside Saudi Arabia. Your browser remembers the language and the light or dark mode you pick, and those choices never reach us.</p>
 <h3>When you email us</h3><p>We get your email address and whatever you write, and we use them only to reply. Our mailbox is on Gmail, so Google stores the message. We don’t sell or share it, and we delete it when you ask.</p>
 <h3>When you open a project</h3><p>Each project stores different things, so each one has its own policy:</p><ul class="pvl"></ul>
-<h3>Your rights</h3><p>Under the Saudi Personal Data Protection Law you can ask to see your data, get a copy, correct it or have it deleted. Write to <a href="mailto:info.marbo@marwanbarbood.com">info.marbo@marwanbarbood.com</a> and we’ll reply within 30 days.</p>
+<h3>Your rights</h3><p>Under the Saudi Personal Data Protection Law you can ask to see your data, get a copy, correct it or have it deleted. Write to <a href="mailto:info.marbo@marwanbarbood.com">info.marbo@marwanbarbood.com</a> and we’ll reply.</p>
 <h3>Who we are</h3><p>Marwan Barbood runs Marbo and is responsible for this site. If this policy changes, we update it here with a new date.</p>
-<p class="up">Last updated: 27 December 2026</p></div>
+<p class="up">Last updated: 28 December 2026</p></div>
 <div class="tx" lang="ar" dir="rtl" hidden><h2 tabindex="-1">الخصوصية</h2>
 <p class="lead">يمكنك تصفح هذا الموقع دون أن تعرّفنا بنفسك. لا توجد فيه حسابات ولا نماذج ولا ملفات تعريف ارتباط ولا إعلانات ولا أدوات تتبع.</p>
 <h3>عندما تزور الموقع</h3><p>الموقع مستضاف على GitHub Pages، وقد تسجل الاستضافة عنوان الإنترنت (IP) ووقت زيارتك، لتشغيل الموقع وحمايته. وقد تكون خوادمها خارج المملكة العربية السعودية. ويتذكر متصفحك اللغة والمظهر الفاتح أو الداكن اللذين تختارهما، ولا يصلنا هذان الاختياران.</p>
 <h3>عندما تراسلنا</h3><p>يصلنا بريدك الإلكتروني وما تكتبه، ونستخدمهما للرد عليك فقط. بريدنا على Gmail، ولذلك تُحفظ الرسالة لدى Google. لا نبيع رسالتك ولا نشاركها، ونحذفها متى طلبت.</p>
 <h3>عندما تفتح أحد المشاريع</h3><p>يحفظ كل مشروع بيانات مختلفة، ولذلك لكل مشروع سياسته:</p><ul class="pvl"></ul>
-<h3>حقوقك</h3><p>يحق لك بموجب نظام حماية البيانات الشخصية السعودي أن تطلع على بياناتك، أو تحصل على نسخة منها، أو تصححها، أو تطلب حذفها. راسلنا على <a dir="ltr" href="mailto:info.marbo@marwanbarbood.com">info.marbo@marwanbarbood.com</a> ونرد عليك خلال 30 يوماً.</p>
+<h3>حقوقك</h3><p>يحق لك بموجب نظام حماية البيانات الشخصية السعودي أن تطلع على بياناتك، أو تحصل على نسخة منها، أو تصححها، أو تطلب حذفها. راسلنا على <a dir="ltr" href="mailto:info.marbo@marwanbarbood.com">info.marbo@marwanbarbood.com</a> ونرد عليك.</p>
 <h3>من نحن</h3><p>يدير مروان باربود ماربو، وهو المسؤول عن هذا الموقع. إذا تغيرت هذه السياسة نحدّثها هنا مع التاريخ الجديد.</p>
-<p class="up">آخر تحديث: 27 ديسمبر 2026</p></div></div></dialog>
+<p class="up">آخر تحديث: 28 ديسمبر 2026</p></div></div></dialog>
 <script>{
 const box=document.getElementById('theme'),sys=matchMedia('(prefers-color-scheme:dark)'),root=document.documentElement,metas=document.querySelectorAll('meta[name=theme-color]');
 const paint=()=>{const set=root.dataset.theme,dark=set?set==='dark':sys.matches;box.classList.toggle('dark',dark);for(const b of box.querySelectorAll('button'))b.setAttribute('aria-pressed',(b.dataset.m==='dark')===dark);if(set)for(const m of metas)m.content=dark?'#141413':'#faf9f5'};
@@ -208,7 +208,7 @@ $('foot').innerHTML=[[t('Projects'),R],['AORM',A],...R.filter(p=>p.g).map(p=>[p.
 /* search ring */
 $('ring').innerHTML=`<svg viewBox="-40 -40 80 40" aria-hidden="true"><g><circle r="17"/><path d="M0.0 -24.5L0.0 -37.0M-10.6 -22.1L-16.1 -33.3M-19.2 -15.3L-28.9 -23.1M-23.9 -5.5L-36.1 -8.2M-23.9 5.5L-36.1 8.2M-19.2 15.3L-28.9 23.1M-10.6 22.1L-16.1 33.3M-0.0 24.5L-0.0 37.0M10.6 22.1L16.1 33.3M19.2 15.3L28.9 23.1M23.9 5.5L36.1 8.2M23.9 -5.5L36.1 -8.2M19.2 -15.3L28.9 -23.1M10.6 -22.1L16.1 -33.3" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></g></svg><div class="orb">${P.map((p,i)=>{const a=i/P.length*6.2832-1.5708;return`<div style="left:${50+36*Math.cos(a)}%;top:${50+36*Math.sin(a)}%"><a href="${url(p)}" data-i="${i}">${tile(p)}${g(p,'n')}</a></div>`}).join('')}</div>`;
 q.placeholder=t('Search Marbo');$('chips').innerHTML=['AORM','Tools','Games','Links'].map(x=>`<button>${t(x)}</button>`).join('');
-all('.pvl').forEach(u=>{const k=u.closest('[lang]').lang,o=L;L=k;u.innerHTML=P.map(p=>`<li><b>${g(p,'n')}</b><a href="${url(p)}/privacy.html">${t('Read its policy')}</a></li>`).join('');L=o})}
+all('.pvl').forEach(u=>{const k=u.closest('[lang]').lang,o=L;L=k;u.innerHTML=P.map(p=>`<li><b>${g(p,'n')}</b><a href="${url(p)}${p.k==='jabndi'?'/#privacy-'+k:'/privacy.html'}">${t('Read its policy')}</a></li>`).join('');L=o})}
 function dPan(i){pan=i;[...$('pans').children].forEach((e,j)=>{e.classList.toggle('on',i===j);e.querySelector('button').setAttribute('aria-expanded',i===j)})}
 $('pans').onclick=e=>{const b=e.target.closest('.pan');if(b&&!e.target.closest('a'))dPan(+b.dataset.i)};
 const IC={x:['X','<path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>'],
