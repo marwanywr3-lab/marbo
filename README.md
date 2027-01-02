@@ -1,6 +1,6 @@
-# Marbo
+# Tarmeo
 
-One light. Every project. The home of Marwan Barbood's apps, tools and games: https://marbo.marwanbarbood.com
+One light. Every project. The home of Marwan Barbood's apps, tools and games: https://tarmeo.marwanbarbood.com
 
 - `index.html` is the whole site, in Arabic and English, with no build step.
 - `img/`, `video/` and `fonts/` hold its files.
